@@ -1,0 +1,4 @@
+model A,model B,mean diff macro-F1 (A-B),folds A better,paired t-test p,Wilcoxon p,"McNemar (A right, B wrong / A wrong, B right)",McNemar p,"significant (McNemar, 0.05)"
+DenseNet121 + channel attention,DenseNet121 (plain),0.0133,5 of 5,0.123,0.0625,69 / 57,0.3271,no
+DenseNet121 + channel attention,CBAM-ResNet50 (Task 2 model),0.0307,4 of 5,0.0929,0.125,104 / 73,0.0239,yes
+DenseNet121 + channel attention,ResNet50 (plain),0.0315,3 of 5,0.3307,0.4375,107 / 76,0.0263,yes

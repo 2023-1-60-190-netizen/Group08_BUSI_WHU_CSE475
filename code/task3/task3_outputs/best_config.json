@@ -1,0 +1,9 @@
+{
+  "backbone": "densenet121",
+  "attention": "channel",
+  "dropout": 0.5,
+  "lr": 0.0003,
+  "seed": 2024,
+  "val_macro_f1": 0.8377495462794918,
+  "name": "DenseNet121 + channel attention"
+}

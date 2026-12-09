@@ -1,0 +1,6 @@
+,images,Grad-CAM heat inside tumour,tumour share of image (chance),lift (x chance)
+all,149,0.093,0.045,2.07
+true benign,100,0.07,0.039,1.79
+true malignant,49,0.142,0.057,2.49
+prediction wrong,30,0.134,0.067,2.0
+prediction correct,119,0.083,0.039,2.13

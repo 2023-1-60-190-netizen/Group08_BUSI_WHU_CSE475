@@ -1,0 +1,4 @@
+,accuracy,f1_macro,f1_weighted,precision_macro,recall_macro,recall_benign,recall_malignant,roc_auc,pr_auc
+DenseNet121 (plain) = best baseline,0.792 ± 0.029,0.767 ± 0.038,0.793 ± 0.031,0.765 ± 0.034,0.772 ± 0.045,0.830 ± 0.030,0.714 ± 0.102,0.829 ± 0.018,0.731 ± 0.025
+CBAM-ResNet50 = first model (Task 2),0.743 ± 0.015,0.725 ± 0.011,0.748 ± 0.013,0.724 ± 0.007,0.744 ± 0.016,0.740 ± 0.060,0.748 ± 0.085,0.808 ± 0.025,0.698 ± 0.013
+FINAL: DenseNet121 + channel attention,0.785 ± 0.018,0.758 ± 0.024,0.786 ± 0.019,0.759 ± 0.018,0.762 ± 0.031,0.830 ± 0.040,0.694 ± 0.089,0.794 ± 0.021,0.700 ± 0.031

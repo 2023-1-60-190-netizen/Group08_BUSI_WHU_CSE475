@@ -1,0 +1,5 @@
+Model,accuracy,f1_macro,roc_auc,recall_malignant
+DenseNet121 (plain),0.785 ± 0.030,0.771 ± 0.025,0.851 ± 0.020,0.694 ± 0.075
+ResNet50 (plain),0.763 ± 0.037,0.752 ± 0.040,0.832 ± 0.039,0.710 ± 0.077
+CBAM-ResNet50 (Task 2 model),0.764 ± 0.015,0.753 ± 0.015,0.832 ± 0.034,0.706 ± 0.030
+DenseNet121 + channel attention,0.798 ± 0.031,0.784 ± 0.034,0.860 ± 0.027,0.694 ± 0.076
